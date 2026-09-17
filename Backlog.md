@@ -17,7 +17,7 @@
 | [HU018](Historias-de-usuario#hu018) | Editar información del parqueadero | 2 |  | |  |
 | [HU005](Historias-de-usuario#hu005) | Reservar un puesto | 5 | |  |  |
 | [HU006](Historias-de-usuario#hu006) | Pagar reserva (pasarela simulada) | 8 | |  |  |
-| [HU007](Historias-de-usuario#hu007) | Cancelar reserva | 3 | |  | Javier |
+| [HU007](Historias-de-usuario#hu007) | Cancelar reserva | 3 | |  |  |
 | [HU008](Historias-de-usuario#hu008) | Ver historial de reservas (cliente) | 2 | |  |  |
 | [HU009](Historias-de-usuario#hu009) | Calificar parqueadero | 2 | |  |  |
 | [HU010](Historias-de-usuario#hu010) | Notificación de estado de reserva (cliente) | 3 | |  |  |
