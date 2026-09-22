@@ -17,7 +17,9 @@
 ---
 
 **Formatos**
-[Dayly`s Sprint 1](sprint1)
+-[Dayly`s Sprint 1](sprint1)
+
+---
 
 **Diseño UML de la solución**
 
