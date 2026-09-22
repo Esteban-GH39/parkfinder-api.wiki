@@ -13,11 +13,6 @@
 
 **Desarrollo**
 - [SPRINT 1 - Backlog 1](SPRINT1-Backlog1)
-
----
-
-**Formatos**
-
 - [Dayly`s Sprint 1](sprint1)
 
 ---
