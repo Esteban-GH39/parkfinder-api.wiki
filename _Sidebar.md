@@ -17,7 +17,8 @@
 ---
 
 **Formatos**
--[Dayly`s Sprint 1](sprint1)
+
+- [Dayly`s Sprint 1](sprint1)
 
 ---
 
