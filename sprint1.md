@@ -5,9 +5,9 @@
 
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |----|--------------|----------------|--------------------------|-------------------|
-| [HU001](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-01) | Esteban Giron | Su código sigue en la arquitectura anterior (`com.parkfinder`), sin conexión a Neon. No hay commits nuevos desde el Daily 3. | No está migrada a la arquitectura nueva (`org.parkfinder`) ni conectada a Neon. | Migrar a la arquitectura nueva y conectar a Neon — pendiente desde el Daily 3. |
-| [HU018](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-18) | Javier Niño | Implementó la creación de parqueadero (`POST /parqueaderos`) en la arquitectura por capas, con validaciones y conexión a Neon por variables de entorno. | La columna `capacidadTotal` en Neon quedó como texto, no como número, lo que hace fallar la migración de esquema al arrancar. Tampoco hay endpoint para listar parqueaderos, lo que limita a otras HU. | Completar los tests del backend (hoy vacíos) y corregir el tipo de `capacidadTotal`. |
-| [HU019](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-19) | Dylan Martinez | Reconstruyó su HU sobre la arquitectura nueva. Detectó y corrigió una incompatibilidad entre Lombok y JDK 25 que impedía compilar todo el proyecto. Verificó en vivo contra Neon (creación, edición con historial, validaciones y manejo de errores) y migró el frontend a la API nueva, con 11 pruebas automatizadas. | Ninguno propio. | Escribir tests automatizados del backend y abrir el PR hacia la rama de HU-18 (`develop` aún no la tiene fusionada). |
+| [HU001](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-01) | Esteban Giron | Continuó trabajando en su HU | Ninguno | Migrar a la arquitectura nueva y conectar a Neon |
+| [HU018](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-18) | Javier Niño | Implementó la creación de parqueadero (`POST /parqueaderos`) en la arquitectura por capas, con validaciones y conexión a Neon por variables de entorno | La columna `capacidadTotal` en Neon quedó como texto, no como número, lo que hace fallar la migración de esquema al arrancar | Completar los tests del backend y corregir el tipo de `capacidadTotal` |
+| [HU019](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-19) | Dylan Martinez | Reconstruyó su HU sobre la arquitectura nueva. Detectó y corrigió una incompatibilidad entre Lombok y JDK 25 que impedía compilar todo el proyecto. Verificó en vivo contra Neon (creación, edición con historial, validaciones y manejo de errores) y migró el frontend a la API nueva, con 11 pruebas automatizadas | Ninguno propio | Escribir tests automatizados del backend y abrir el PR hacia la rama de HU-18 |
 
 ---
 
@@ -31,7 +31,7 @@
 
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |----|--------------|----------------|--------------------------|-------------------|
-| [HU001](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-01) | Esteban Giron | Avanzó en el desarrollo de su HU, según lo planteado en el Daily 1 | Ninguno | Continuar con la lógica de su HU |
+| [HU001](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-01) | Esteban Giron | Avanzó en el desarrollo de su HU | Ninguno | Continuar con la lógica de su HU |
 | [HU018](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-18) | Javier Niño | Inicio del desarrollo del backend | Ninguno | Avanzar en la estructura del backend |
 | [HU019](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-19) | Dylan Martinez | Continuación del desarrollo, avanzando en la creación de la base de datos | Ninguno | Terminar el diseño de la base de datos |
 
