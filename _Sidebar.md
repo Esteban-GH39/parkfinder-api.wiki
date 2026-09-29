@@ -13,8 +13,8 @@
 
 **Desarrollo**
 **Sprint 1**
-- [Backlog](SPRINT-Backlog)
-- [Dayly`s Sprint ](sprint)
+- [Backlog 1](SPRINT1-Backlog1)
+- [Dayly`s Sprint 1](sprint1)
 
 ---
 
