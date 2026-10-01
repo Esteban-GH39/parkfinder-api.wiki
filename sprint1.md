@@ -1,3 +1,15 @@
+## Daily 5. Fecha: 30/09/2026 - Hora: _:__ p.m.
+
+**Invitados:** -
+**Asistentes:** (Developers) Esteban Giron / Javier Niño / Dylan Martinez
+
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|----|--------------|----------------|--------------------------|-------------------|
+| [HU001](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-01) | Esteban Giron | Migró el registro de cliente a la arquitectura nueva (`org.parkfinder`, por capas) conectado a Neon, y retiró del repo el código de la arquitectura anterior. Su PR #4 fue mergeado a `developBase` | (completar) | (completar) |
+| [HU018](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-18) | Javier Niño | Actualizó el registro de parqueadero con `zona` y las tarifas por hora, día y noche, y habilitó CORS para cualquier puerto del frontend. Resolvió los conflictos de merge con `developBase`, que ya incluye HU-01 y HU-18 | (completar) | (completar) |
+| [HU019](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-19) | Dylan Martinez | Integró su HU con `developBase` y adaptó la edición a los campos nuevos. Agregó `GET /parqueaderos/{id}` y el listado, y una pantalla con la lista para elegir cuál editar. Verificó contra Neon la edición con historial, el 404 y las validaciones 400. Escribió 15 tests de backend y 23 en total en frontend (todos pasan). Abrió los PR hacia `developBase` (backend) y `develop` (frontend) | `application.yml` en `developBase` tiene `drop-and-create`, que borra todas las tablas de Neon en cada arranque, incluido el historial. El control de dueño depende de HU-17 y HU-27 | Atender los comentarios de los PR, resolver conflictos del merge y cerrar la HU al aprobarse. Proponer volver a `update` en `application.yml` |
+
+---
 ## Daily 4. Fecha: 28/09/2026 - Hora: 7:00 p.m.
 
 **Invitados:** -
