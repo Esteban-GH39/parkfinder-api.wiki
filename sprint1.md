@@ -1,4 +1,4 @@
-## Daily 5. Fecha: 30/09/2026 - Hora: _:__ p.m.
+## Daily 5. Fecha: 30/09/2026 - Hora: 10:00 p.m.
 
 **Invitados:** -
 **Asistentes:** (Developers) Esteban Giron / Javier Niño / Dylan Martinez
