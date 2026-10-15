@@ -25,7 +25,7 @@
 | [HU-17](HU-17) | Inicio de sesión de administrador | 2 | | | | | | | |
 | [HU-18](HU-18) | Registro del parqueadero (con representante) | 5 | X | | | | | | Javier |
 | [HU-19](HU-19) | Listado de parqueaderos propios | 3 | X | | | | | | Dylan |
-| [HU-20](HU-20) | Edición del parqueadero con trazabilidad de cambios | 5 | | X | | | | | Javier |
+| [HU-20](HU-20) | Edición del parqueadero  | 5 | | X | | | | | Javier |
 | [HU-21](HU-21) | Gestión manual de ocupación y disponibilidad | 8 | | | | | | | |
 | [HU-22](HU-22) | Visualización de reservas en tiempo real (admin) | 8 | | | | | | | |
 | [HU-23](HU-23) | Gestión del estado de las reservas | 3 | | | | | | | |
