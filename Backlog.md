@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 | [HU-01](HU-01) | Registro de cuenta de cliente | 3 | X | | Esteban |
 | [HU-02](HU-02) | Inicio de sesión de cliente | 2 | | | |
-| [HU-03](HU-03) | Búsqueda de parqueaderos | 5 | X | | Esteban |
+| [HU-03](HU-03) | Búsqueda de parqueaderos | 5 |  | |  |
 | [HU-04](HU-04) | Visualización de disponibilidad en tiempo real | 8 | | | |
 | [HU-05](HU-05) | Consulta del detalle del parqueadero | 3 | | | |
 | [HU-06](HU-06) | Reserva de un cupo con retención temporal | 8 | | | |
