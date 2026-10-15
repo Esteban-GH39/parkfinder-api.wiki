@@ -31,7 +31,7 @@
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |----|--------------|----------------|--------------------------|-------------------|
 | [HU001](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-01) | Esteban Giron | Ajuste del registro y búsqueda de parqueaderos según la nueva bd | Ninguno | Validar que su HU quede funcionando con Neon |
-| [HU018](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-18) | Javier Niño | Desarrollo del frontend y configuración de la BD en Neon | Ninguno | Apoyar a los demás con la conexión a la nueva base de datos |
+| [HU018](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-18) | Javier Niño | Desarrollo del frontend, parte backend y configuración de la BD en Neon | Ninguno | Apoyar a los demás con la conexión a la nueva base de datos |
 | [HU019](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-19) | Dylan Martinez | Ajuste de su HU con la nueva base de datos | Ninguno | Migrar las consultas de su HU a Neon |
 
 ---
