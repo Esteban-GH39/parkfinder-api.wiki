@@ -11,7 +11,6 @@
 
 ---
 
-**Desarrollo**
 **Sprint 1**
 - [Backlog 1](SPRINT1-Backlog1)
 - [Dayly`s Sprint 1](sprint1)
