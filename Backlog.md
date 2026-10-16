@@ -12,7 +12,7 @@
 | [HU-04](HU-04) | Visualización de disponibilidad en tiempo real | 8 | | | | | | | |
 | [HU-05](HU-05) | Consulta del detalle del parqueadero | 3 | | | | | | | |
 | [HU-06](HU-06) | Reserva de un cupo con retención temporal | 8 | | X | | | | | Dylan |
-| [HU-07](HU-07) | Pago mediante pasarela simulada | 5 | | Opcional | | | | | Dylan / Javier |
+| [HU-07](HU-07) | Pago mediante pasarela simulada | 5 | | Opcional | | | | | Dylan |
 | [HU-08](HU-08) | Confirmación de reserva según resultado del pago | 5 | | | | | | | |
 | [HU-09](HU-09) | Generación de comprobante de reserva | 3 | | | | | | | |
 | [HU-10](HU-10) | Cancelación de reserva | 3 | | | | | | | |
