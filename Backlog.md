@@ -26,7 +26,7 @@
 | [HU-18](HU-18) | Registro del parqueadero (con representante) | 5 | X | | | | | | Javier |
 | [HU-19](HU-19) | Listado de parqueaderos propios | 3 | X | | | | | | Dylan |
 | [HU-20](HU-20) | Edición del parqueadero con trazabilidad de cambios | 5 | | | | | | | |
-| [HU-21](HU-21) | Gestión manual de ocupación y disponibilidad | 8 | | | | | | | |
+| [HU-21](HU-21) | Gestión manual de ocupación y disponibilidad | 8 | |X| | | | | Javier |
 | [HU-22](HU-22) | Visualización de reservas en tiempo real (admin) | 8 | | | | | | | |
 | [HU-23](HU-23) | Gestión del estado de las reservas | 3 | | | | | | | |
 | [HU-24](HU-24) | Historial de reservas e ingresos (admin) | 5 | | | | | | | |
@@ -34,8 +34,8 @@
 | [HU-26](HU-26) | Notificación de nuevas reservas al administrador | 3 | | | | | | | |
 | [HU-27](HU-27) | Cálculo de comisión de la plataforma | 5 | | | | | | | |
 | [HU-28](HU-28) | Control de acceso y permisos por rol | 5 | | | | | | | |
-| [HU-29](HU-29) | Confirmación de la reserva por parte del administrador | Por definir | | X | | | | | Javier |
+
 
 **Total puntos Sprint 1:** 11 (HU-01: 3 + HU-18: 5 + HU-19: 3)
 
-**Total puntos Sprint 2:** 13 + HU-29 por estimar (HU-03: 5 + HU-06: 8). Opcionales: 7 (HU-02: 2 + HU-07: 5)
+**Total puntos Sprint 2:** 13 (HU-03: 5 + HU-06: 8 + HU-21). Opcionales: 7 (HU-02: 2 + HU-07: 5)
