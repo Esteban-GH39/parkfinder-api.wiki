@@ -5,5 +5,5 @@
 | Código | HU | Responsable |
 |---|---|---|
 | [HU-03](HU-03) | Búsqueda de parqueaderos cercanos | Esteban |
-| [HU-18](HU-18) | Registro del parqueadero (con representante) | Javier |
-| [HU-19](HU-19) | Listado de parqueaderos propios | Dylan |
+| [HU-21](HU-21) | Gestión manual de ocupación y disponibilidad (administrador park) | Javier |
+| [HU-06](HU-06) | Reserva de un cupo con retención temporal | Dylan |
