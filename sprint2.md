@@ -5,9 +5,10 @@
 
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |----|--------------|----------------|--------------------------|-------------------|
-| [HU-03](HU-03) | Esteban Giron | Conecté el frontend con el endpoint de búsqueda, con lista de resultados y mensaje cuando no hay. Corregí detalles de la respuesta y completé los tests. | Ninguno | Hacer el PR hacia `developBase`. **Cerrar HU-03.** Si queda tiempo, empezar HU-02 (inicio de sesión de cliente), que es opcional. |
-| [HU-21](HU-21) | Javier Niño | Terminé la pantalla del admin para actualizar la ocupación y la conecté con el backend. Completé los tests. | Ninguno | Hacer el PR y atender los comentarios. **Cerrar HU-21.** Si queda tiempo, apoyar con HU-07 (pago por pasarela), que es opcional. |
-| [HU-06](HU-06) | Dylan Martinez | Quedó la liberación automática del cupo al vencer la retención y la pantalla de reserva conectada al backend. Hice las pruebas de punta a punta. | Ninguno | Hacer el PR hacia `developBase`, atender los comentarios y **cerrar HU-06**. Si queda tiempo, avanzar HU-07, que es opcional. |
+| [HU-03](HU-03) | Esteban Giron | Terminé y probé el backend de la búsqueda por zona y del listado de zonas, y el inicio de sesión con rol (HU-02). Ajusté la estructura de la respuesta y completé los tests. | La búsqueda por dirección y GPS con orden por distancia necesita coordenadas, que `parqueaderos` todavía no tiene. | Conectar el frontend con la búsqueda y mostrar el mensaje cuando no hay resultados. Abrir los PR de HU-03 y HU-02 hacia `developBase` y **cerrarlas**. Acordar con el equipo si se agregan latitud y longitud para la parte de GPS. |
+| [HU-21](HU-21) | Javier Niño | Terminé la pantalla del admin para actualizar la ocupación manual y la conecté con el backend. Ajusté el cálculo de `cuposdisponibles` para que descuente las reservas retenidas que registra HU-06. Completé los tests. | Ninguno | Abrir el PR hacia `developBase`, atender los comentarios y **cerrar HU-21**. Si queda tiempo, apoyar con HU-07 (pago), que es opcional. |
+| [HU-06](HU-06) | Dylan Martinez | Quedó la liberación automática del cupo cuando vence la retención, que devuelve el cupo a `cuposdisponibles`. Conecté la pantalla de reserva con el backend y probé de punta a punta. | Ninguno | Abrir el PR hacia `developBase`, atender los comentarios y **cerrar HU-06**. Si queda tiempo, empezar HU-07 reutilizando la tabla `comprobante` que ya existe, que es opcional. |
+
 
 ---
 
