@@ -2,7 +2,7 @@
 
 ## Retrospectiva Scrum: Sprint 2
 
-**Fecha:** 28 de Septiembre, 2026
+**Fecha:** 28 de Octubre, 2026
 **Facilitador:** Giovanny Niño
 **Equipo:** ParkFinder
 
