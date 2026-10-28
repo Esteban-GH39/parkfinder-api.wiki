@@ -85,13 +85,17 @@ El Sprint 2 tuvo un resultado positivo, ya que se completaron las tres historias
 ## Preguntas obligatorias
 
 **¿Qué hicimos bien?**
+
 Completamos las tres historias de usuario planteadas para el sprint (backend y frontend): búsqueda de parqueaderos cercanos, gestión de ocupación y disponibilidad, y reserva de cupos. Alcanzamos 20 de los 21 puntos de historia comprometidos y mantuvimos el trabajo enfocado en funcionalidades importantes para ParkFinder.
 
 **¿Qué no hicimos tan bien?**
+
 No coordinamos con suficiente anticipación los momentos en los que una historia de usuario dependía de los avances o decisiones tomadas en otra HU desarrollada por un compañero. En algunos casos, fue necesario esperar a que determinada funcionalidad estuviera disponible para poder continuar con el desarrollo de la propia historia, lo que generó pequeños retrasos y ajustes en la planificación del trabajo.
 
 **¿Qué debemos mantener?**
+
 Debemos mantener la distribución clara de las historias de usuario, el trabajo enfocado en los objetivos del sprint y la colaboración entre los integrantes para desarrollar las funcionalidades prioritarias del sistema.
 
 **¿Qué debemos evitar?**
+
 Debemos evitar dejar la integración y las pruebas para el final del sprint. También debemos evitar considerar una historia completamente terminada únicamente porque su desarrollo individual está finalizado; es necesario integrarla y verificar su funcionamiento dentro del producto.
