@@ -10,7 +10,7 @@
 
 ## Video de la Review
 
-Puedes ver la grabación completa aquí: [Sprint 2 Review - Drive](https://drive.google.com/drive/folders/1TpWUSEC8pM-xeeXa81U47DpKc3SO3T2j?usp=sharing)
+Puedes ver la grabación completa aquí: [Sprint 2 Review - Youtube](https://www.youtube.com/watch?v=7ESaXjsfUTc)
 
 ## Conclusiones
 
