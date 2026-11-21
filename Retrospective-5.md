@@ -84,3 +84,4 @@ La arquitectura por capas, el trabajo por ramas `feature/HU-XX` y la revisión d
  
 **¿Qué debemos evitar?**
 Acumular todo lo pendiente en el último sprint y empezar historias que dependen de decisiones aún sin tomar.
+ 
