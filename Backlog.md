@@ -6,7 +6,7 @@
  
 | Código | HU | PHU* | Sprint1 | Sprint2 | Sprint3 | Sprint4 | Sprint5 | Responsable |
 |---|---|---|---|---|---|---|---|---|
-| [HU-01](HU-01---Registro-de-cuenta-de-cliente) | Registro de cuenta de cliente | 3 | X |  |  |  |  | Esteban |
+| [HU-01](HU---01---Registro-de-cuenta-de-cliente) | Registro de cuenta de cliente | 3 | X |  |  |  |  | Esteban |
 | [HU-02](HU-02) | Inicio de sesión de cliente | 2 | X |  |  |  |  | Esteban |
 | [HU-03](HU-03) | Búsqueda de parqueaderos cercanos | 5 |  | X |  |  |  | Esteban |
 | [HU-04](HU-04) | Visualización de disponibilidad en tiempo real | 8 |  | X |  |  |  | Dylan |
