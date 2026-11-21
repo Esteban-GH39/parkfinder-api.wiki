@@ -19,9 +19,9 @@
 
 **Sprint 1**
 - [Sprint 1 - Backlog 1](SPRINT1-Backlog1)
-- [Dayly`s Sprint 1](sprint1)
-- [Review Sprint 1](review1)
-- [Retrospective Sprint 1](retrospective-1)
+- [Dayly`s Sprint 1](Sprint1-Dailys1)
+- [Review Sprint 1](Review1)
+- [Retrospective Sprint 1](Retrospective-1)
 
 ---
 
