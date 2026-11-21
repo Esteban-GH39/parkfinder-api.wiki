@@ -2,7 +2,7 @@
  
 ## Retrospectiva Scrum: Sprint 4
  
-**Fecha:** __ de ______, 2026
+**Fecha:** 8 de Noviembre, 2026
 **Facilitador:** Javier Niño
 **Equipo:** ParkFinder
  
@@ -15,9 +15,9 @@
 **Historias de usuario trabajadas:**
 - **HU-12** — Historial de reservas del cliente (Parcial)
 - **HU-13** — Calificación y comentarios del parqueadero
-- **HU-22** — Visualización de reservas en tiempo real (admin)
+- **HU-22** — Visualización de reservas en tiempo real (administrador)
 - **HU-23** — Gestión del estado de las reservas
-- **HU-24** — Historial de reservas e ingresos (admin)
+- **HU-24** — Historial de reservas e ingresos
 - **HU-33** — Ingreso, cobro y salida de vehículos con placa (nueva)
 **Métricas Clave:**
 - Puntos de historia comprometidos: 30 (Esteban: 11, Javier: 8, Dylan: 11)
