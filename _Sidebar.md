@@ -3,11 +3,17 @@
 
 ---
 
+**Modelos Diagramales**
+- [Diagrama de Componentes](Diagrama-de-Componentes)
+- [Diagrama de Despliegue](Diagrama-de-Despliegue)
+- [Diagrama de Datos](Diagrama-de-Datos)
+
+---
+
 **Análisis**
 - [Requerimientos](Requerimientos)
 - [Historias de usuario](Historias-de-usuario)
 - [Backlog](Backlog)
-
 
 ---
 
