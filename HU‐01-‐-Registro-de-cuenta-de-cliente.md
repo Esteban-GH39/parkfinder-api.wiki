@@ -12,7 +12,7 @@
 | **Puntos estimados** | 3 |
 | **Iteración asignada** | 1 |
 | **Programador responsable** | Esteban |
-| **Estado** | ✅ Hecha |
+| **Estado** | Hecha |
  
 **Descripción:**
 Como cliente quiero crear una cuenta con nombre, correo electrónico y contraseña para poder acceder posteriormente a las funcionalidades de búsqueda, reserva y pago del sistema.
