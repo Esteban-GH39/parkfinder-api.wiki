@@ -11,7 +11,7 @@
 | **Puntos estimados** | 2 |
 | **Iteración asignada** | 1 |
 | **Programador responsable** | Esteban |
-| **Estado** | ✅ Hecha |
+| **Estado** | Hecha |
  
 **Descripción:**
 Como cliente quiero iniciar sesión con mi correo y contraseña para tener una sesión activa que me permita buscar, reservar y pagar en el sistema.
