@@ -88,4 +88,3 @@ El hábito de probar cada capa por separado (backend con PowerShell antes que co
  
 **¿Qué debemos evitar?**
 Empezar a desarrollar sin una estructura base acordada por todo el equipo, cambiar infraestructura crítica (base de datos, puertos) sin avisar con anticipación, y tocar módulos de otros integrantes sin coordinación previa.
- 
