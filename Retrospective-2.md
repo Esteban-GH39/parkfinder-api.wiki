@@ -2,7 +2,7 @@
  
 ## Retrospectiva Scrum: Sprint 2
  
-**Fecha:** __ de ______, 2026
+**Fecha:** 13 de Octubre, 2026
 **Facilitador:** Javier Niño
 **Equipo:** ParkFinder
  
