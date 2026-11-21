@@ -1,36 +1,64 @@
-## Daily 3. Fecha: __/__/2026 - Hora: _:__ p.m.
+# Dailys Sprint 4
+ 
+## Daily 5. Fecha: 08/11/2026 - Hora: 7:00 p.m.
  
 **Invitados:** -
 **Asistentes:** (Developers) Esteban Giron / Javier Niño / Dylan Martinez
  
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |----|--------------|----------------|--------------------------|-------------------|
-| [HU012](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-12) / [HU013](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-13) / [HU024](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-24) | Esteban Giron | Terminó la calificación y comentarios y el historial de reservas e ingresos del administrador. El historial del cliente quedó funcionando | El historial del cliente aún no muestra el valor de cada reserva ni el estado "Cancelada" | Dejar documentado lo pendiente de HU-12 y **cerrar HU-13 y HU-24** |
-| [HU033](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-33) | Javier Niño | Terminó el flujo de ingreso, cobro y salida de vehículos con placa | Ninguno | Atender comentarios del PR y **cerrar HU-33**; apoyar a Esteban con el valor y el estado de HU-12 |
-| [HU022](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-22) / [HU023](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-23) | Dylan Martinez | Terminó la vista en tiempo real de reservas y la gestión de su estado | Ninguno | Abrir PR y **cerrar HU-22 y HU-23** |
+| [HU012](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-12) / [HU013](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-13) / [HU024](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-24) | Esteban Giron | Dejó funcionando la calificación y el historial de ingresos del administrador. El historial del cliente quedó funcionando en lo básico | El historial del cliente no muestra el valor de cada reserva ni el estado "Cancelada" | Dejar documentado lo pendiente de HU-12 y **cerrar HU-13 y HU-24** |
+| [HU033](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-33) | Javier Niño | Terminó el flujo de ingreso, cobro y salida de vehículos con placa | Ninguno | Atender comentarios del PR y **cerrar HU-33** |
+| [HU022](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-22) / [HU023](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-23) | Dylan Martinez | Terminó la vista de reservas en tiempo real y la gestión de su estado | Ninguno | Abrir PR y **cerrar HU-22 y HU-23** |
  
 ---
  
-## Daily 2. Fecha: __/__/2026 - Hora: _:__ p.m.
+## Daily 4. Fecha: 05/11/2026 - Hora: 7:00 p.m.
  
 **Invitados:** -
 **Asistentes:** (Developers) Esteban Giron / Javier Niño / Dylan Martinez
  
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |----|--------------|----------------|--------------------------|-------------------|
-| [HU012](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-12) / [HU013](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-13) / [HU024](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-24) | Esteban Giron | Avanzó el historial del cliente y la calificación del parqueadero | Para mostrar el valor de la reserva, el historial necesita datos del pago del Sprint 3 | Terminar HU-13 e iniciar el historial de ingresos del administrador |
-| [HU033](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-33) | Javier Niño | Avanzó el registro de ingreso y salida de vehículos con placa | El cálculo del cobro debe usar las tarifas por hora, día y noche de HU-25 | Implementar el cobro y el cierre de la salida |
-| [HU022](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-22) / [HU023](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-23) | Dylan Martinez | Avanzó la vista en tiempo real de reservas del administrador | Ninguno | Terminar la actualización automática e iniciar la gestión del estado de las reservas |
+| [HU012](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-12) / [HU013](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-13) / [HU024](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-24) | Esteban Giron | Avanzó el historial de reservas e ingresos del administrador | El historial del cliente aún no muestra el valor de cada reserva ni el estado "Cancelada" | Terminar el historial de ingresos y revisar qué falta en HU-12 |
+| [HU033](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-33) | Javier Niño | Terminó la salida del vehículo y el cierre del cobro | Ninguno | Probar el flujo ingreso → cobro → salida y abrir el PR |
+| [HU022](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-22) / [HU023](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-23) | Dylan Martinez | Avanzó la gestión del estado de las reservas | Ninguno | Terminar HU-23 y abrir los PR |
  
 ---
  
-## Daily 1. Fecha: __/__/2026 - Hora: _:__ p.m.
+## Daily 3. Fecha: 02/11/2026 - Hora: 7:00 p.m.
  
 **Invitados:** -
 **Asistentes:** (Developers) Esteban Giron / Javier Niño / Dylan Martinez
  
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |----|--------------|----------------|--------------------------|-------------------|
-| [HU012](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-12) | Esteban Giron | Planeó el sprint y revisó las reservas ya existentes | Ninguno | Implementar el historial del cliente |
-| [HU033](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-33) | Javier Niño | Definió el flujo de ingreso, cobro y salida con placa, que surgió como historia nueva | HU-33 es una historia de 8 puntos y no estaba prevista | Implementar el registro de ingreso de vehículos |
-| [HU022](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-22) | Dylan Martinez | Definió cómo el administrador recibe las reservas de su parqueadero | Ninguno | Implementar la vista en tiempo real |
+| [HU012](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-12) / [HU013](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-13) / [HU024](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-24) | Esteban Giron | Terminó la calificación y los comentarios del parqueadero | Ninguno | Iniciar el historial de reservas e ingresos del administrador (HU-24) |
+| [HU033](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-33) | Javier Niño | Implementó el cobro según la tarifa que corresponde a cada vehículo | Los casos límite del cobro (cambio de hora a noche, cambio de día) necesitan pruebas | Agregar pruebas de casos límite y hacer la salida del vehículo |
+| [HU022](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-22) / [HU023](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-23) | Dylan Martinez | Terminó la vista de reservas en tiempo real | Ninguno | Iniciar la gestión del estado de las reservas (HU-23) |
+ 
+---
+ 
+## Daily 2. Fecha: 30/10/2026 - Hora: 7:00 p.m.
+ 
+**Invitados:** -
+**Asistentes:** (Developers) Esteban Giron / Javier Niño / Dylan Martinez
+ 
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|----|--------------|----------------|--------------------------|-------------------|
+| [HU012](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-12) / [HU013](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-13) / [HU024](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-24) | Esteban Giron | Avanzó el historial del cliente e inició la calificación y los comentarios del parqueadero | Para mostrar el valor de cada reserva, el historial necesita datos del pago del Sprint 3 | Terminar la calificación (HU-13) |
+| [HU033](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-33) | Javier Niño | Implementó el registro de ingreso con placa | Ninguno | Implementar el cobro usando las tarifas por hora, día y noche |
+| [HU022](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-22) / [HU023](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-23) | Dylan Martinez | Avanzó la vista de reservas del administrador | Ninguno | Terminar la actualización automática de la vista |
+ 
+---
+ 
+## Daily 1. Fecha: 27/10/2026 - Hora: 7:00 p.m.
+ 
+**Invitados:** -
+**Asistentes:** (Developers) Esteban Giron / Javier Niño / Dylan Martinez
+ 
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|----|--------------|----------------|--------------------------|-------------------|
+| [HU012](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-12) / [HU013](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-13) / [HU024](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-24) | Esteban Giron | Planeó el sprint y revisó las reservas existentes para armar el historial del cliente | Ninguno | Implementar el historial de reservas del cliente |
+| [HU033](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-33) | Javier Niño | Definió el flujo de ingreso, cobro y salida de vehículos con placa, que surgió como historia nueva | HU-33 es una historia de 8 puntos que no estaba prevista en el sprint | Implementar el registro de ingreso de vehículos con placa |
+| [HU022](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-22) / [HU023](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-23) | Dylan Martinez | Definió cómo el administrador recibe las reservas de su parqueadero en tiempo real | Ninguno | Implementar la vista de reservas en tiempo real |
