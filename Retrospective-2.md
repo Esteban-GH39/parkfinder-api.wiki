@@ -82,3 +82,4 @@ La coordinación explícita entre historias dependientes y la separación de his
  
 **¿Qué debemos evitar?**
 Aceptar historias grandes sin dividirlas y dejar para el final las pruebas en dispositivo real.
+ 
