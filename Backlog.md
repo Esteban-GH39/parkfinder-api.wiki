@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|---|---|
 | [HU-01](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9001-%E2%80%90-Registro-de-cuenta-de-cliente) | Registro de cuenta de cliente | 3 | X |  |  |  |  | Esteban |
 | [HU-02](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9002-%E2%80%90-Inicio-de-sesión-de-cliente) | Inicio de sesión de cliente | 2 | X |  |  |  |  | Esteban |
-| [HU-03](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9003-%E2%80%90-Búsqueda-de-parqueaderos-cercanos) | Búsqueda de parqueaderos cercanos | 5 |  | X |  |  |  | Esteban |
+| [HU-03](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9003-%E2%80%90-Búsqueda-de-parqueaderos) | Búsqueda de parqueaderos cercanos | 5 |  | X |  |  |  | Esteban |
 | [HU-04](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9004-%E2%80%90-Visualización-de-disponibilidad-en-tiempo-real) | Visualización de disponibilidad en tiempo real | 8 |  | X |  |  |  | Dylan |
 | [HU-05](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9005-%E2%80%90-Consulta-del-detalle-del-parqueadero) | Consulta del detalle del parqueadero | 3 |  | X |  |  |  | Dylan |
 | [HU-06](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9006-%E2%80%90-Reserva-de-un-cupo-con-retención-temporal) | Reserva de un cupo con retención temporal | 8 |  |  | X |  |  | Javier |
