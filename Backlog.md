@@ -7,38 +7,38 @@
 | Código | HU | PHU* | Sprint1 | Sprint2 | Sprint3 | Sprint4 | Sprint5 | Responsable |
 |---|---|---|---|---|---|---|---|---|
 | [HU-01](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9001-%E2%80%90-Registro-de-cuenta-de-cliente) | Registro de cuenta de cliente | 3 | X |  |  |  |  | Esteban |
-| [HU-02](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-02---Inicio-de-sesión-de-cliente) | Inicio de sesión de cliente | 2 | X |  |  |  |  | Esteban |
-| [HU-03](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-03---Búsqueda-de-parqueaderos-cercanos) | Búsqueda de parqueaderos cercanos | 5 |  | X |  |  |  | Esteban |
-| [HU-04](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-04---Visualización-de-disponibilidad-en-tiempo-real) | Visualización de disponibilidad en tiempo real | 8 |  | X |  |  |  | Dylan |
-| [HU-05](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-05---Consulta-del-detalle-del-parqueadero) | Consulta del detalle del parqueadero | 3 |  | X |  |  |  | Dylan |
-| [HU-06](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-06---Reserva-de-un-cupo-con-retención-temporal) | Reserva de un cupo con retención temporal | 8 |  |  | X |  |  | Javier |
-| [HU-07](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-07---Pago-mediante-pasarela-simulada) | Pago mediante pasarela simulada | 5 |  |  | X |  |  | Esteban |
-| [HU-08](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-08---Confirmación-de-reserva-según-resultado-del-pago) | Confirmación de reserva según resultado del pago | 5 |  |  | X |  |  | Esteban |
-| [HU-09](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-09---Generación-de-comprobante-de-reserva) | Generación de comprobante de reserva | 3 |  |  | X |  |  | Javier |
-| [HU-10](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-10---Cancelación-de-reserva) | Cancelación de reserva | 3 |  |  | X |  |  | Dylan |
-| [HU-11](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-11---Liberación-automática-de-reservas-no-pagadas) | Liberación automática de reservas no pagadas | 5 |  |  | X |  |  | Dylan |
-| [HU-12](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-12---Historial-de-reservas-del-cliente) | Historial de reservas del cliente | 3 |  |  |  | X |  | Esteban |
-| [HU-13](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-13---Calificación-y-comentarios-del-parqueadero) | Calificación y comentarios del parqueadero | 3 |  |  |  | X |  | Esteban |
-| [HU-14](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-14---Notificaciones-de-estado-de-la-reserva) | Notificaciones de estado de la reserva | 5 |  |  |  |  | X | Javier |
-| [HU-15](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-15---Alertas-de-disponibilidad-por-zona-o-parqueadero) | Alertas de disponibilidad por zona o parqueadero | 5 |  |  |  |  | X | Dylan |
-| [HU-16](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-16---Registro-de-cuenta-de-administrador) | Registro de cuenta de administrador | 3 | X |  |  |  |  | Javier |
-| [HU-17](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-17---Inicio-de-sesión-de-administrador) | Inicio de sesión de administrador | 2 | X |  |  |  |  | Dylan |
-| [HU-18](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-18---Registro-del-parqueadero-%28con-representante%29) | Registro del parqueadero (con representante) | 5 | X |  |  |  |  | Javier |
-| [HU-19](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-19---Listado-de-parqueaderos-propios) | Listado de parqueaderos propios | 3 | X |  |  |  |  | Dylan |
-| [HU-20](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-20---Edición-del-parqueadero-con-trazabilidad-de-cambios) | Edición del parqueadero con trazabilidad de cambios | 5 | X |  |  |  |  | Dylan |
-| [HU-21](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-21---Gestión-manual-de-ocupación-y-disponibilidad) | Gestión manual de ocupación y disponibilidad | 8 |  | X |  |  |  | Javier |
-| [HU-22](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-22---Visualización-de-reservas-en-tiempo-real-%28admin%29) | Visualización de reservas en tiempo real (admin) | 8 |  |  |  | X |  | Dylan |
-| [HU-23](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-23---Gestión-del-estado-de-las-reservas) | Gestión del estado de las reservas | 3 |  |  |  | X |  | Dylan |
-| [HU-24](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-24---Historial-de-reservas-e-ingresos-%28admin%29) | Historial de reservas e ingresos (admin) | 5 |  |  |  | X |  | Esteban |
-| [HU-25](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-25---Configuración-de-tarifas) | Configuración de tarifas | 2 | X |  |  |  |  | Javier |
-| [HU-26](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-26---Notificación-de-nuevas-reservas-al-administrador) | Notificación de nuevas reservas al administrador | 3 |  |  |  |  | X | Javier |
-| [HU-27](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-27---Cálculo-de-comisión-de-la-plataforma) | Cálculo de comisión de la plataforma | 5 |  |  |  |  | X | Dylan |
-| [HU-28](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-28---Control-de-acceso-y-permisos-por-rol) | Control de acceso y permisos por rol | 5 |  |  |  |  | X | Esteban |
-| [HU-29](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-29---Billetera-de-saldo%3A-recarga%2C-movimientos-y-pago-con-saldo) | Billetera de saldo: recarga, movimientos y pago con saldo (nueva) | 5 |  |  |  |  | X | Esteban |
-| [HU-30](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-30---Reembolso-al-saldo-al-cancelar-una-reserva) | Reembolso al saldo al cancelar una reserva (nueva) | 3 |  |  |  |  | X | Javier |
-| [HU-31](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-31---Perfil-del-cliente) | Perfil del cliente (nueva) | 3 | X |  |  |  |  | Esteban |
-| [HU-32](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-32---Ruta-y-ubicación-hacia-el-parqueadero) | Ruta y ubicación hacia el parqueadero (nueva) | 5 |  | X |  |  |  | Esteban |
-| [HU-33](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-33---Ingreso%2C-cobro-y-salida-de-vehículos-con-placa) | Ingreso, cobro y salida de vehículos con placa (nueva) | 8 |  |  |  | X |  | Javier |
+| [HU-02](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9002-%E2%80%90-Inicio-de-sesión-de-cliente) | Inicio de sesión de cliente | 2 | X |  |  |  |  | Esteban |
+| [HU-03](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9003-%E2%80%90-Búsqueda-de-parqueaderos-cercanos) | Búsqueda de parqueaderos cercanos | 5 |  | X |  |  |  | Esteban |
+| [HU-04](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9004-%E2%80%90-Visualización-de-disponibilidad-en-tiempo-real) | Visualización de disponibilidad en tiempo real | 8 |  | X |  |  |  | Dylan |
+| [HU-05](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9005-%E2%80%90-Consulta-del-detalle-del-parqueadero) | Consulta del detalle del parqueadero | 3 |  | X |  |  |  | Dylan |
+| [HU-06](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9006-%E2%80%90-Reserva-de-un-cupo-con-retención-temporal) | Reserva de un cupo con retención temporal | 8 |  |  | X |  |  | Javier |
+| [HU-07](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9007-%E2%80%90-Pago-mediante-pasarela-simulada) | Pago mediante pasarela simulada | 5 |  |  | X |  |  | Esteban |
+| [HU-08](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9008-%E2%80%90-Confirmación-de-reserva-según-resultado-del-pago) | Confirmación de reserva según resultado del pago | 5 |  |  | X |  |  | Esteban |
+| [HU-09](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9009-%E2%80%90-Generación-de-comprobante-de-reserva) | Generación de comprobante de reserva | 3 |  |  | X |  |  | Javier |
+| [HU-10](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9010-%E2%80%90-Cancelación-de-reserva) | Cancelación de reserva | 3 |  |  | X |  |  | Dylan |
+| [HU-11](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9011-%E2%80%90-Liberación-automática-de-reservas-no-pagadas) | Liberación automática de reservas no pagadas | 5 |  |  | X |  |  | Dylan |
+| [HU-12](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9012-%E2%80%90-Historial-de-reservas-del-cliente) | Historial de reservas del cliente | 3 |  |  |  | X |  | Esteban |
+| [HU-13](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9013-%E2%80%90-Calificación-y-comentarios-del-parqueadero) | Calificación y comentarios del parqueadero | 3 |  |  |  | X |  | Esteban |
+| [HU-14](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9014-%E2%80%90-Notificaciones-de-estado-de-la-reserva) | Notificaciones de estado de la reserva | 5 |  |  |  |  | X | Javier |
+| [HU-15](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9015-%E2%80%90-Alertas-de-disponibilidad-por-zona-o-parqueadero) | Alertas de disponibilidad por zona o parqueadero | 5 |  |  |  |  | X | Dylan |
+| [HU-16](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9016-%E2%80%90-Registro-de-cuenta-de-administrador) | Registro de cuenta de administrador | 3 | X |  |  |  |  | Javier |
+| [HU-17](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9017-%E2%80%90-Inicio-de-sesión-de-administrador) | Inicio de sesión de administrador | 2 | X |  |  |  |  | Dylan |
+| [HU-18](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9018-%E2%80%90-Registro-del-parqueadero-%28con-representante%29) | Registro del parqueadero (con representante) | 5 | X |  |  |  |  | Javier |
+| [HU-19](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9019-%E2%80%90-Listado-de-parqueaderos-propios) | Listado de parqueaderos propios | 3 | X |  |  |  |  | Dylan |
+| [HU-20](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9020-%E2%80%90-Edición-del-parqueadero-con-trazabilidad-de-cambios) | Edición del parqueadero con trazabilidad de cambios | 5 | X |  |  |  |  | Dylan |
+| [HU-21](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9021-%E2%80%90-Gestión-manual-de-ocupación-y-disponibilidad) | Gestión manual de ocupación y disponibilidad | 8 |  | X |  |  |  | Javier |
+| [HU-22](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9022-%E2%80%90-Visualización-de-reservas-en-tiempo-real-%28admin%29) | Visualización de reservas en tiempo real (admin) | 8 |  |  |  | X |  | Dylan |
+| [HU-23](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9023-%E2%80%90-Gestión-del-estado-de-las-reservas) | Gestión del estado de las reservas | 3 |  |  |  | X |  | Dylan |
+| [HU-24](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9024-%E2%80%90-Historial-de-reservas-e-ingresos-%28admin%29) | Historial de reservas e ingresos (admin) | 5 |  |  |  | X |  | Esteban |
+| [HU-25](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9025-%E2%80%90-Configuración-de-tarifas) | Configuración de tarifas | 2 | X |  |  |  |  | Javier |
+| [HU-26](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9026-%E2%80%90-Notificación-de-nuevas-reservas-al-administrador) | Notificación de nuevas reservas al administrador | 3 |  |  |  |  | X | Javier |
+| [HU-27](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9027-%E2%80%90-Cálculo-de-comisión-de-la-plataforma) | Cálculo de comisión de la plataforma | 5 |  |  |  |  | X | Dylan |
+| [HU-28](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9028-%E2%80%90-Control-de-acceso-y-permisos-por-rol) | Control de acceso y permisos por rol | 5 |  |  |  |  | X | Esteban |
+| [HU-29](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9029-%E2%80%90-Billetera-de-saldo%3A-recarga%2C-movimientos-y-pago-con-saldo) | Billetera de saldo: recarga, movimientos y pago con saldo (nueva) | 5 |  |  |  |  | X | Esteban |
+| [HU-30](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9030-%E2%80%90-Reembolso-al-saldo-al-cancelar-una-reserva) | Reembolso al saldo al cancelar una reserva (nueva) | 3 |  |  |  |  | X | Javier |
+| [HU-31](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9031-%E2%80%90-Perfil-del-cliente) | Perfil del cliente (nueva) | 3 | X |  |  |  |  | Esteban |
+| [HU-32](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9032-%E2%80%90-Ruta-y-ubicación-hacia-el-parqueadero) | Ruta y ubicación hacia el parqueadero (nueva) | 5 |  | X |  |  |  | Esteban |
+| [HU-33](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9033-%E2%80%90-Ingreso%2C-cobro-y-salida-de-vehículos-con-placa) | Ingreso, cobro y salida de vehículos con placa (nueva) | 8 |  |  |  | X |  | Javier |
  
 **Total puntos Sprint 1:** 28 (HU-01: 3 + HU-02: 2 + HU-16: 3 + HU-17: 2 + HU-18: 5 + HU-19: 3 + HU-20: 5 + HU-25: 2 + HU-31: 3)
 *Foco: cuentas, registro de parqueaderos y tarifas.*
@@ -83,3 +83,4 @@ Hc Hecha · Pc Parcial · Pd Pendiente
 **Avance de las 28 HU originales:** 21 hechas (92 de 123 puntos), 4 parciales y 3 pendientes.
  
 **Puntos por responsable (incluye las HU nuevas):** Dylan: 50, Esteban: 49, Javier: 48
+ 
