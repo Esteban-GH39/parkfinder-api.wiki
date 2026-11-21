@@ -7,13 +7,13 @@
  
 | Código | HU | PHU | Estado | Responsable |
 |---|---|---|---|---|
-| [HU-28](HU-28) | Control de acceso y permisos por rol | 5 | Hecha | Esteban |
-| [HU-29](HU-29) | Billetera de saldo: recarga, movimientos y pago con saldo (nueva) | 5 | Hecha | Esteban |
-| [HU-14](HU-14) | Notificaciones de estado de la reserva | 5 | Pendiente | Javier |
-| [HU-26](HU-26) | Notificación de nuevas reservas al administrador | 3 | Parcial | Javier |
-| [HU-30](HU-30) | Reembolso al saldo al cancelar una reserva (nueva) | 3 | Hecha | Javier |
-| [HU-15](HU-15) | Alertas de disponibilidad por zona o parqueadero | 5 | Pendiente | Dylan |
-| [HU-27](HU-27) | Cálculo de comisión de la plataforma | 5 | Pendiente | Dylan |
+| [HU-28](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9028-%E2%80%90-Control-de-acceso-y-permisos-por-rol) | Control de acceso y permisos por rol | 5 | Hecha | Esteban |
+| [HU-29](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9029-%E2%80%90-Billetera-de-saldo%3A-recarga%2C-movimientos-y-pago-con-saldo) | Billetera de saldo: recarga, movimientos y pago con saldo (nueva) | 5 | Hecha | Esteban |
+| [HU-14](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9014-%E2%80%90-Notificaciones-de-estado-de-la-reserva) | Notificaciones de estado de la reserva | 5 | Pendiente | Javier |
+| [HU-26](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9026-%E2%80%90-Notificación-de-nuevas-reservas-al-administrador) | Notificación de nuevas reservas al administrador | 3 | Parcial | Javier |
+| [HU-30](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9030-%E2%80%90-Reembolso-al-saldo-al-cancelar-una-reserva) | Reembolso al saldo al cancelar una reserva (nueva) | 3 | Hecha | Javier |
+| [HU-15](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9015-%E2%80%90-Alertas-de-disponibilidad-por-zona-o-parqueadero) | Alertas de disponibilidad por zona o parqueadero | 5 | Pendiente | Dylan |
+| [HU-27](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9027-%E2%80%90-Cálculo-de-comisión-de-la-plataforma) | Cálculo de comisión de la plataforma | 5 | Pendiente | Dylan |
  
 **Pendiente:**
 - **HU-14:** notificaciones de confirmación, cancelación y vencimiento.
