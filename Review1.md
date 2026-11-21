@@ -1,0 +1,15 @@
+# Sprint 1 - Review
+
+## Objetivos del Sprint
+- Implementación HU-01 / HU-18 / HU-19.
+- Configuración básica de la API y conexión con la app móvil.
+- Primeros casos de prueba.
+
+## Video de la Review
+Puedes ver la grabación completa aquí: [Sprint 1 Review - YouTube](https://www.youtube.com/watch?v=y5q6IykYGL8)
+
+## Conclusiones
+- Se cumplieron los objetivos principales del sprint.
+- Se identificaron mejoras en la experiencia de usuario.
+- Se identificaron mejoras en la metodología de desarrollo de la aplicación a nivel frontend y backend.
+
