@@ -29,7 +29,7 @@
 | [HU-21](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9021-%E2%80%90-Gestión-manual-de-ocupación-y-disponibilidad) | Gestión manual de ocupación y disponibilidad | 8 |  | X |  |  |  | Javier |
 | [HU-22](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9022-%E2%80%90-Visualización-de-reservas-en-tiempo-real-%28administrador%29) | Visualización de reservas en tiempo real (administrador) | 8 |  |  |  | X |  | Dylan |
 | [HU-23](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9023-%E2%80%90-Gestión-del-estado-de-las-reservas) | Gestión del estado de las reservas | 3 |  |  |  | X |  | Dylan |
-| [HU-24](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9024-%E2%80%90-Historial-de-reservas-e-ingresos-%28admin%29) | Historial de reservas e ingresos (admin) | 5 |  |  |  | X |  | Esteban |
+| [HU-24](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9024-%E2%80%90-Historial-de-reservas-e-ingresos-%28administrador%29) | Historial de reservas e ingresos (administrador) | 5 |  |  |  | X |  | Esteban |
 | [HU-25](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9025-%E2%80%90-Configuración-de-tarifas) | Configuración de tarifas | 2 | X |  |  |  |  | Javier |
 | [HU-26](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9026-%E2%80%90-Notificación-de-nuevas-reservas-al-administrador) | Notificación de nuevas reservas al administrador | 3 |  |  |  |  | X | Javier |
 | [HU-27](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU%E2%80%9027-%E2%80%90-Cálculo-de-comisión-de-la-plataforma) | Cálculo de comisión de la plataforma | 5 |  |  |  |  | X | Dylan |
