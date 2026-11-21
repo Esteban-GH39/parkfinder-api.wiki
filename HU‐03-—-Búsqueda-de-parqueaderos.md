@@ -11,7 +11,7 @@
 | **Puntos estimados** | 5 |
 | **Iteración asignada** | 3 |
 | **Programador responsable** | Esteban |
-| **Estado** | 🟡 Parcial |
+| **Estado** | Parcial |
  
 **Descripción:**
 Como cliente quiero buscar parqueaderos por zona, dirección o mi ubicación GPS actual para encontrar opciones cercanas antes de reservar.
