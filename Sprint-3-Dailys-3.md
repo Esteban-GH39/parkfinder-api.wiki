@@ -5,9 +5,9 @@
  
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |----|--------------|----------------|--------------------------|-------------------|
-| [HU028](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-28) / [HU029](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-29) | Esteban Giron | Dejó funcionando el token (JWT) con verificación del rol en cada endpoint y la billetera de saldo (recarga, movimientos y pago con saldo) | Ninguno | **Cerrar HU-28 y HU-29** y apoyar a Javier y Dylan con las notificaciones y la comisión |
-| [HU014](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-14) / [HU026](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-26) / [HU030](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-30) | Javier Niño | Terminó el reembolso al saldo al cancelar una reserva. Avanzó la notificación al administrador, pero hoy solo se refresca el panel | Las notificaciones de estado aún no están implementadas y falta definir el canal de notificación activa | **Cerrar HU-30**; definir el canal e implementar HU-14 y completar HU-26 |
-| [HU015](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-15) / [HU027](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-27) | Dylan Martinez | Preparó el modelo para registrar la comisión por reserva pagada y revisó las alertas de disponibilidad | Falta definir el porcentaje de comisión de la plataforma | Acordar el porcentaje e implementar HU-27; luego HU-15 reutilizando el canal de notificaciones |
+| [HU007](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-07) / [HU008](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-08) | Esteban Giron | Terminó la pasarela de pago simulada y la confirmación de la reserva según el resultado del pago | Ninguno | Abrir los PR y **cerrar HU-07 y HU-08** |
+| [HU006](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-06) / [HU009](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-09) | Javier Niño | Dejó estable la reserva con retención temporal y generó el comprobante de reserva | Ninguno | Atender comentarios de los PR y **cerrar HU-06 y HU-09** |
+| [HU010](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-10) / [HU011](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-11) | Dylan Martinez | Terminó la cancelación de reservas y la liberación automática de las no pagadas | Ninguno | Probar el flujo completo entre los tres y **cerrar HU-10 y HU-11** |
  
 ---
  
@@ -18,9 +18,9 @@
  
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |----|--------------|----------------|--------------------------|-------------------|
-| [HU028](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-28) / [HU029](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-29) | Esteban Giron | Avanzó el control de acceso por rol y la billetera (recarga y movimientos) | Ninguno | Terminar el pago con saldo y exponer el saldo para el reembolso de Javier |
-| [HU030](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-30) / [HU026](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-26) | Javier Niño | Avanzó el reembolso al cancelar y la notificación de nuevas reservas | HU-30 necesita la billetera de HU-29 | Integrar el reembolso con el saldo e iniciar HU-14 |
-| [HU027](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-27) | Dylan Martinez | Revisó dónde se calcula el valor de la reserva para aplicar la comisión | Falta definir el porcentaje | Acordar el porcentaje con el equipo |
+| [HU007](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-07) / [HU008](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-08) | Esteban Giron | Avanzó la pasarela simulada y la confirmación según el resultado del pago | La confirmación necesita que la retención de HU-06 esté estable | Integrar con la reserva de Javier |
+| [HU006](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-06) / [HU009](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-09) | Javier Niño | Cerró la reserva con retención temporal | Ninguno | Iniciar el comprobante de reserva (HU-09) |
+| [HU010](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-10) / [HU011](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-11) | Dylan Martinez | Avanzó la cancelación y la tarea que libera reservas vencidas | La liberación necesita el estado de la reserva definido por HU-06 | Terminar la liberación automática con el tiempo de retención |
  
 ---
  
@@ -31,6 +31,6 @@
  
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |----|--------------|----------------|--------------------------|-------------------|
-| [HU028](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-28) | Esteban Giron | Planeó el sprint y priorizó HU-28 por ser la base de seguridad del sistema | Ninguno | Implementar JWT y verificar el rol en cada endpoint |
-| [HU014](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-14) | Javier Niño | Revisó los eventos de reserva que generan notificación (confirmación, cancelación y vencimiento) | Ninguno | Empezar con HU-26 y HU-30 |
-| [HU015](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-15) | Dylan Martinez | Revisó la disponibilidad y el flujo de pago para ubicar las alertas y la comisión | Ninguno | Preparar HU-27 y HU-15 |
+| [HU007](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-07) | Esteban Giron | Planeó el sprint y definió la interfaz de la pasarela simulada | Ninguno | Implementar la pasarela de pago simulada |
+| [HU006](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-06) | Javier Niño | Definió el modelo de reserva, sus estados y el tiempo de retención | Las historias del flujo dependen de HU-06; hay que compartir pronto los estados con los demás | Compartir el modelo de reserva e implementar la retención temporal |
+| [HU010](https://github.com/Esteban-GH39/parkfinder-api/wiki/HU-10) | Dylan Martinez | Revisó cómo se libera un cupo al cancelar o vencer una reserva | Ninguno | Implementar la cancelación de reservas |
