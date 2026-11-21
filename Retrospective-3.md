@@ -2,7 +2,7 @@
  
 ## Retrospectiva Scrum: Sprint 3
  
-**Fecha:** __ de ______, 2026
+**Fecha:** 26 de Octubre, 2026
 **Facilitador:** Dylan Martinez
 **Equipo:** ParkFinder
  
