@@ -82,3 +82,4 @@ La claridad en el orden de las dependencias y el uso de una pasarela simulada pa
  
 **¿Qué debemos evitar?**
 Dejar que historias encadenadas esperen un modelo que no se ha compartido con el resto del equipo.
+ 
