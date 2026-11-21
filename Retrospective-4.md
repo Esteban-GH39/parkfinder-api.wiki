@@ -1,28 +1,27 @@
-<!-- BORRADOR: completar fecha y facilitador, y ajustar lo que el equipo realmente dijo en la retrospectiva. -->
-# Retrospectiva
+# Retrospectiva 4
  
 ## Retrospectiva Scrum: Sprint 4
  
-**Fecha:** __ de ________, 2026
-**Facilitador:** (completar)
+**Fecha:** __ de ______, 2026
+**Facilitador:** Javier Niño
 **Equipo:** ParkFinder
  
 ---
  
 ## Resumen del Sprint
  
-**Objetivo del Sprint (Sprint Goal):** Que el dueño del parqueadero pueda ver sus reservas en tiempo real, validar el código del cliente y registrar el ingreso, el cobro y la salida de cada vehículo, y consultar sus ingresos, y que el cliente vea su historial de reservas y califique el parqueadero.
+**Objetivo del Sprint (Sprint Goal):** Darle al dueño del parqueadero las herramientas para operar su negocio (reservas en tiempo real, estados, historial, ingresos y control de vehículos) y al cliente su historial y calificaciones.
  
 **Historias de usuario trabajadas:**
-- **HU-12** — Historial de reservas del cliente (Parcialmente)
+- **HU-12** — Historial de reservas del cliente (Parcial)
 - **HU-13** — Calificación y comentarios del parqueadero
 - **HU-22** — Visualización de reservas en tiempo real (admin)
 - **HU-23** — Gestión del estado de las reservas
 - **HU-24** — Historial de reservas e ingresos (admin)
-- **HU-33** — Ingreso, cobro y salida de vehículos con placa
+- **HU-33** — Ingreso, cobro y salida de vehículos con placa (nueva)
 **Métricas Clave:**
-- Puntos de historia comprometidos: 30 (HU-12: 3, HU-13: 3, HU-22: 8, HU-23: 3, HU-24: 5, HU-33: 8)
-- Puntos de historia terminados: 27 (HU-12 quedó parcial: falta mostrar el valor de cada reserva y distinguir las canceladas)
+- Puntos de historia comprometidos: 30 (Esteban: 11, Javier: 8, Dylan: 11)
+- Puntos de historia terminados: 27 (HU-12 quedó parcial)
 - Velocidad del equipo: 27 puntos
 ---
  
@@ -30,46 +29,37 @@
  
 ### 1. ¿Qué nos impulsó a avanzar? (Viento en las velas)
  
-- **El recorrido del dueño quedó completo:** reserva, validación del código, ingreso con placa, cobro, salida y, después, calificación del cliente funcionan de punta a punta.
-- **Pruebas sobre las reglas de dinero:** el cálculo del cobro por hora, día y noche quedó con 12 casos de prueba y las estadías con 11, además de 10 del historial de ingresos.
-- **Dependencias dichas en voz alta desde el primer daily:** se acordó que HU-33 iba antes que HU-23 y HU-13, y eso evitó trabajo rehecho.
-- **Trabajo repartido entre los tres:** Esteban 9 puntos, Dylan 8 y Javier 13.
-- **Pantallas con pruebas:** la del código de reserva quedó con 17 tests.
+- **Carga repartida entre los tres:** 11 / 8 / 11 puntos, con cada uno a cargo de un frente distinto (historial y calificaciones, ingreso y cobro, reservas del dueño).
+- **Reutilización de lo ya construido:** reservas, pagos y tarifas de sprints anteriores sirvieron de base para el historial, los ingresos y el cobro por placa.
+- **Valor visible para el dueño:** el sistema ya cubre la operación diaria, no solo la reserva del cliente.
 ### 2. ¿Qué nos frenó o detuvo? (Anclas)
  
-- **HU-33 no estaba en el análisis inicial:** se agregó durante el desarrollo, pesa 8 puntos y resultó ser requisito de HU-23 (ingreso por reserva) y de HU-13 (calificar solo con salida registrada).
-- **HU-12 quedó incompleta:** la tarjeta de la reserva no muestra el valor y las canceladas aparecen como vencidas.
-- **Calificaciones sin tests del backend:** HU-13 se entregó sin pruebas automatizadas.
-- **Carga desigual:** Javier cargó 13 de los 30 puntos, 8 de ellos en una sola historia.
-- **El panel en tiempo real tiene retraso de hasta 5 s:** se eligió consultar cada 5 s en vez de websockets por simplicidad.
+- **Historia nueva grande (HU-33, 8 puntos):** apareció durante el sprint y entró sin retirar otra historia.
+- **Historial de cliente incompleto:** HU-12 necesita el valor y el estado "Cancelada", datos que dependen de pagos y cancelaciones del Sprint 3.
+- **Mucha dependencia de datos de otros módulos:** historial, ingresos y estados de reservas leen la misma información y requieren coordinación.
 ### 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
  
-- **Endpoints del dueño sin autenticación:** cualquiera que conozca el id de un administrador puede consultar sus reservas e ingresos (`/reservas/admin/{adminId}`, `/historial/admin/{adminId}`). Es el riesgo de HU-28, y ahora afecta datos de negocio.
-- **Carga sobre la base compartida:** cada panel de dueño abierto consulta Neon cada 5 s, y con varios dueños la carga crece sin control.
-- **Dinero como `double` en ingresos y cobros:** al sumar muchos valores pueden aparecer diferencias de redondeo.
-- **Estado de la reserva inconsistente entre pantallas:** una reserva cancelada se muestra como vencida, lo que confunde a quien revisa su historial.
+- **Cobro y salida con placa:** un error en el cálculo de tiempo o tarifa afecta dinero real del dueño.
+- **Inconsistencia entre reserva y vehículo físico:** una reserva pagada y un vehículo que ingresa sin reserva deben convivir sin descuadrar los cupos.
+- **Control de acceso aún pendiente:** el dueño solo debería ver sus reservas e ingresos, y eso depende de HU-28 (Sprint 5).
 ---
  
 ## Ideas de Mejora (Brainstorming)
  
-- **[Idea 1]** → Cuando aparezca una historia nueva que bloquea a otras, reordenar el sprint ese mismo día y avisarlo en el daily.
-- **[Idea 2]** → Cerrar HU-12: mostrar el valor de cada reserva y el estado "Cancelada".
-- **[Idea 3]** → Escribir los tests del backend de calificaciones.
-- **[Idea 4]** → Repartir las historias grandes (8 puntos) en dos personas.
-- **[Idea 5]** → Aumentar el intervalo de consulta del panel o pasar a websockets cuando haya varios dueños.
-- **[Idea 6]** → Hacer HU-28 antes de seguir agregando endpoints con datos del negocio.
+- **[Idea 1]** → Cuando surja una historia nueva grande, decidir en el momento qué historia sale del sprint.
+- **[Idea 2]** → Pruebas con casos límite del cobro (cambio de hora a noche, cambio de día, tiempo cero).
+- **[Idea 3]** → Terminar HU-12 con los datos de valor y estado "Cancelada" al inicio del Sprint 5.
+- **[Idea 4]** → Priorizar HU-28 al inicio del Sprint 5 para cerrar el riesgo de acceso entre dueños.
 ---
  
 ## Plan de Acción (Action Items)
  
 | # | Acción Concreta | Responsable (Owner) | Criterio de Aceptación / Éxito |
 |---|---|---|---|
-| 1 | Mostrar el valor de cada reserva y el estado "Cancelada" en "Mis reservas" | Esteban | HU-12 completa y probada con una reserva cancelada |
-| 2 | Escribir los tests del backend de calificaciones | Esteban | Tests de calificar, repetir calificación y calificar sin salida registrada |
-| 3 | Revisar el consumo del panel en tiempo real contra Neon | Dylan | Medición de consultas por minuto con 1 y con 5 paneles abiertos |
-| 4 | Definir la política para historias nuevas a mitad de sprint | Todo el equipo | Regla escrita: qué se saca del sprint cuando entra una historia de 8 puntos |
-| 5 | Evaluar `BigDecimal` o pesos enteros para ingresos y cobros | Javier | Propuesta revisada por el equipo |
-| 6 | Priorizar HU-28 para el siguiente sprint | Esteban | HU-28 en el primer lugar del backlog del Sprint 5 |
+| 1 | Completar HU-12: mostrar valor y estado "Cancelada" | Esteban | Historial muestra ambos datos con prueba manual |
+| 2 | Pruebas con casos límite del cobro por tarifas | Javier | Tests automatizados para hora, día y noche |
+| 3 | Verificar que cada admin solo vea sus datos (reservas, ingresos y vehículos) | Dylan | Prueba con dos administradores distintos |
+| 4 | Revisión cruzada de HU-33 | Esteban / Dylan | Al menos un revisor distinto del autor |
  
 ---
  
@@ -82,14 +72,14 @@
 ## Preguntas obligatorias
  
 **¿Qué hicimos bien?**
-Dejamos funcionando el recorrido completo del dueño y de la calificación, probamos las reglas de cobro con casos concretos, y nombramos las dependencias entre historias desde el primer daily.
+Repartimos la carga entre los tres, reutilizamos módulos previos y entregamos las herramientas de gestión del dueño, incluida una historia nueva muy relevante.
  
 **¿Qué no hicimos tan bien?**
-Una historia grande y no prevista (HU-33) entró a mitad de sprint, HU-12 quedó incompleta y las calificaciones se entregaron sin tests del backend.
+Dejamos HU-12 parcial y aceptamos HU-33 sin sacar otra historia del sprint.
  
 **¿Qué debemos mantener?**
-Hablar de las dependencias entre historias en los dailies, y probar con casos concretos todo lo que toque dinero.
+La distribución de puntos entre los tres integrantes y la reutilización de lo ya construido.
  
 **¿Qué debemos evitar?**
-Entregar historias sin pruebas, dejar que una persona cargue una historia de 8 puntos sin apoyo, y seguir agregando datos del negocio detrás de endpoints que no verifican quién pregunta.
+Agregar historias grandes a mitad de sprint sin ajustar el alcance, y dejar datos del historial para después.
  
