@@ -2,7 +2,7 @@
  
 ## Retrospectiva Scrum: Sprint 5
  
-**Fecha:** __ de ______, 2026
+**Fecha:** 22 de noviembre, 2026
 **Facilitador:** Dylan Martinez
 **Equipo:** ParkFinder
  
