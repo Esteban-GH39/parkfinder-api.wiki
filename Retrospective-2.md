@@ -1,114 +1,84 @@
 # Retrospectiva 2
-
+ 
 ## Retrospectiva Scrum: Sprint 2
-
-**Fecha:** 28 de Octubre, 2026
-**Facilitador:** Giovanny Niño
+ 
+**Fecha:** __ de ______, 2026
+**Facilitador:** Javier Niño
 **Equipo:** ParkFinder
-
+ 
 ---
-
+ 
 ## Resumen del Sprint
-
-**Objetivo del Sprint (Sprint Goal):** Desarrollar la reservación de cupos y búsqueda de parqueaderos cercanos, junto con la gestión manual de ocupación de los parqueaderos desde el rol de administrador. Utilizando la base técnica estructura de proyecto, conexión a la BD y flujo de ramas, sobre la cual se esta construyendo el sistema de ParkFinder.
-
+ 
+**Objetivo del Sprint (Sprint Goal):** Permitir que el cliente encuentre un parqueadero, consulte su detalle y vea su disponibilidad en tiempo real, con base en la ocupación que registra el administrador.
+ 
 **Historias de usuario trabajadas:**
-- **HU-03** — Búsqueda de parqueaderos cercanos
-- **HU-21** — Gestión manual de ocupación y disponibilidad.
-- **HU-06** — Reserva de un cupo con retención temporal. 
-
-
+- **HU-03** — Búsqueda de parqueaderos cercanos (Parcial)
+- **HU-04** — Visualización de disponibilidad en tiempo real
+- **HU-05** — Consulta del detalle del parqueadero
+- **HU-21** — Gestión manual de ocupación y disponibilidad
+- **HU-32** — Ruta y ubicación hacia el parqueadero (nueva)
 **Métricas Clave:**
-- Puntos de historia comprometidos: 21 (HU-03: 5, HU-06: 8, HU-21: 8)
-- Puntos de historia terminados: 20 (HU-03, HU-06, HU-21 completadas, pendiente la integración a la rama principal)
-- Velocidad del equipo: 20 puntos
-
+- Puntos de historia comprometidos: 29 (Esteban: 10, Javier: 8, Dylan: 11)
+- Puntos de historia terminados: 24 (HU-03 quedó parcial)
+- Velocidad del equipo: 24 puntos
 ---
-
+ 
 ## Dinámica de la Retrospectiva: El Barco Velero (Sailboat)
-
+ 
 ### 1. ¿Qué nos impulsó a avanzar? (Viento en las velas)
-
-- **Definición clara de las historias de usuario:** trabajar sobre HU-03, HU-06 y HU-21 permitió que el equipo tuviera claridad sobre las funcionalidades que debía desarrollar durante el sprint.
-- **Trabajo enfocado en funcionalidades prioritarias:** el equipo logró avanzar en la búsqueda de parqueaderos, la reserva de cupos y la gestión de ocupación y disponibilidad, cubriendo funcionalidades importantes para el funcionamiento de ParkFinder.
-- **Desarrollo de las historias de usuario de principio a fin:** las tres historias comprometidas fueron desarrolladas y se consideran completadas, alcanzando 20 de los 21 puntos de historia comprometidos.
-- **Uso de una base técnica previamente establecida:** contar con la estructura del proyecto, la conexión a la base de datos y el flujo de ramas permitió que el equipo pudiera concentrarse principalmente en la implementación de las nuevas funcionalidades.
-
+ 
+- **Arquitectura por capas ya definida:** con `developBase` estable, cada quien trabajó su módulo sin reestructurar código a mitad de sprint.
+- **Dependencia bien identificada entre HU-21 y HU-04:** la disponibilidad se alimenta de la ocupación manual, y se coordinó el orden de entrega entre Javier y Dylan.
+- **Carga repartida entre los tres:** 10 / 8 / 11 puntos, sin una sola persona sobrecargada.
 ### 2. ¿Qué nos frenó o detuvo? (Anclas)
-
-- **Necesidad de mejorar la coordinación durante la integración:** desarrollar las historias de manera independiente facilita el avance, pero al momento de integrar los cambios es necesario contar con una coordinación adecuada para evitar conflictos y garantizar que las funcionalidades trabajen correctamente en conjunto.
-- **Validación conjunta de las funcionalidades:** algunas funcionalidades pueden funcionar correctamente de manera individual, pero requieren una revisión integrada para comprobar que el flujo completo de ParkFinder se comporte como se espera.
-- **Tiempo destinado a pruebas y validación: ** aunque los cambios se integraron correctamente en develop y el proyecto compiló, fue necesario dedicar tiempo adicional a validar que las funcionalidades desarrolladas respondieran correctamente a los escenarios planteados en las historias de usuario.
--** Ajustes durante el desarrollo:** algunas decisiones de implementación tuvieron que revisarse o ajustarse a medida que avanzaba el desarrollo, lo que pudo generar pequeños retrasos frente a la planificación inicial.
-
-
-
-
+ 
+- **Arrastre de HU-03 desde el Sprint 1:** la búsqueda hubo que reimplementarla en la arquitectura nueva, y eso consumió tiempo del sprint.
+- **Historias de 8 puntos:** HU-04 y HU-21 son grandes y dejaron poco margen para imprevistos.
+- **Dependencia del GPS del dispositivo:** el orden por distancia y la ruta (HU-32) requieren permisos y pruebas en dispositivo real, no solo en emulador.
+- **Alcance creciente:** HU-32 se agregó durante el desarrollo sin retirar nada del sprint.
 ### 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
-
-- **Riesgo de considerar una HU terminada antes de su integración:** debido a que las historias desarrolladas están relacionadas, existe el riesgo de que un cambio realizado en una funcionalidad afecte el comportamiento esperado de otra.
-- **Riesgo de inconsistencias entre funcionalidades:** debido a que las historias desarrolladas están relacionadas, existe el riesgo de que un cambio realizado en una funcionalidad afecte el comportamiento esperado de otra.
-- **Riesgo de reducir el tiempo para pruebas:**si el desarrollo consume la mayor parte del sprint, puede quedar menos tiempo disponible para realizar pruebas funcionales, correcciones y validaciones antes del cierre.
-
-
+ 
+- **Disponibilidad "en tiempo real" basada en ocupación manual:** si el administrador no actualiza, el dato que ve el cliente es incorrecto.
+- **HU-03 incompleta:** los clientes no pueden buscar por dirección y la búsqueda cercana depende del GPS.
+- **Sprint 3 depende de lo construido aquí:** la reserva se apoya en la disponibilidad.
 ---
-
+ 
 ## Ideas de Mejora (Brainstorming)
-
-- **[Idea 1]** → Establecer una revisión conjunta antes de integrar cada HU a la rama principal, verificando que la funcionalidad cumpla con sus criterios de aceptación.
-- **[Idea 2]** → Realizar pruebas de integración de las funcionalidades de búsqueda, reserva y gestión de disponibilidad para comprobar que los diferentes componentes trabajen correctamente entre sí.
-- **[Idea 3]** → Mantener una comunicación constante entre los integrantes cuando una historia dependa de cambios realizados por otro miembro del equipo.
-- **[Idea 4]** → Reservar una parte del tiempo del sprint para integración, pruebas y corrección de posibles conflictos, evitando que estas actividades queden pendientes al cierre.
-- **[Idea 5]** → Realizar una revisión técnica breve entre compañeros antes de cerrar una HU, con el objetivo de detectar posibles errores o inconsistencias.
-- **[Idea 6]** → Evitar agregar cambios de alcance durante el sprint sin discutir previamente su impacto en las historias comprometidas.
-
+ 
+- **[Idea 1]** → Dividir las historias de 8 puntos en partes más pequeñas con entregables intermedios.
+- **[Idea 2]** → Definir un "cierre" claro de HU-03 (qué entra y qué no) para no volver a arrastrarla.
+- **[Idea 3]** → Probar en dispositivo físico desde la mitad del sprint las historias que usan GPS.
+- **[Idea 4]** → Cuando entre una historia nueva a mitad de sprint, acordar cuál se mueve al siguiente.
 ---
-
+ 
 ## Plan de Acción (Action Items)
-
+ 
 | # | Acción Concreta | Responsable (Owner) | Criterio de Aceptación / Éxito |
 |---|---|---|---|
-| 1 | Integrar las HU-03, HU-06 y HU-21 a la rama principal | Todo el equipo | Las tres historias quedan integradas sin conflictos y disponibles en la rama principal |
-| 2 | 	Definir que una HU solo se considere completamente terminada después de su integración y validación | Todo el equipo | La definición de terminado incluye desarrollo, integración y pruebas |
-| 3 | Cambiar `hibernate-orm.schema-management.strategy` de `drop-and-create` a `update` en `application.yml` | Javier  | Confirmado que los datos persisten entre reinicios de Quarkus |
-| 4 | Redactar guía corta de setup de entorno (Java, VS Code, emulador Android, adb reverse) | Esteban | Guía publicada en el wiki, probada por al menos un compañero |
-
+| 1 | Cerrar HU-03: búsqueda por dirección y orden por distancia con GPS | Esteban | Funciona en dispositivo físico y con tests |
+| 2 | Dividir HU-06 (8 pts) en subtareas con entregables parciales | Javier | Subtareas listadas en el wiki antes de iniciar el Sprint 3 |
+| 3 | Mostrar la "última actualización" de la ocupación en la app | Dylan | Dato visible al cliente en la pantalla de disponibilidad |
+| 4 | Acordar regla para historias nuevas a mitad de sprint | Todo el equipo | Regla documentada en el wiki |
+ 
 ---
-
+ 
 ## Notas y Conclusiones del Equipo
-El Sprint 2 tuvo un resultado positivo, ya que se completaron las tres historias de usuario comprometidas: HU-03, HU-06 y HU-21. El equipo alcanzó 20 de los 21 puntos de historia, demostrando un buen nivel de cumplimiento del objetivo planteado.
-
-**Cierre:** La retrospectiva permitió identificar que el equipo está avanzando adecuadamente en la construcción de las funcionalidades de ParkFinder, pero debe fortalecer el proceso de integración y validación para asegurar que el trabajo desarrollado individualmente se convierta efectivamente en una funcionalidad estable del producto.
-
+ 
+**Cierre:** La retrospectiva es un espacio seguro para inspeccionar y adaptar. El enfoque siempre está en mejorar el sistema y el proceso, no en buscar culpables.
+ 
 ---
-
+ 
 ## Preguntas obligatorias
-
+ 
 **¿Qué hicimos bien?**
-
-Completamos las tres historias de usuario planteadas para el sprint (backend y frontend): búsqueda de parqueaderos cercanos, gestión de ocupación y disponibilidad, y reserva de cupos. Alcanzamos 20 de los 21 puntos de historia comprometidos y mantuvimos el trabajo enfocado en funcionalidades importantes para ParkFinder.
-
+Respetamos la arquitectura acordada, coordinamos la dependencia entre ocupación y disponibilidad, y repartimos la carga de forma equilibrada.
+ 
 **¿Qué no hicimos tan bien?**
-
-No coordinamos con suficiente anticipación los momentos en los que una historia de usuario dependía de los avances o decisiones tomadas en otra HU desarrollada por un compañero. En algunos casos, fue necesario esperar a que determinada funcionalidad estuviera disponible para poder continuar con el desarrollo de la propia historia, lo que generó pequeños retrasos y ajustes en la planificación del trabajo.
-
+Arrastramos HU-03 del sprint anterior y no la cerramos completa, y metimos una historia nueva (HU-32) sin ajustar el alcance.
+ 
 **¿Qué debemos mantener?**
-
-Debemos mantener la distribución clara de las historias de usuario, el trabajo enfocado en los objetivos del sprint y la colaboración entre los integrantes para desarrollar las funcionalidades prioritarias del sistema.
-
+La coordinación explícita entre historias dependientes y la separación de historias por integrante.
+ 
 **¿Qué debemos evitar?**
-
-Debemos evitar dejar la integración y las pruebas para el final del sprint. También debemos evitar considerar una historia completamente terminada únicamente porque su desarrollo individual está finalizado; es necesario integrarla y verificar su funcionamiento dentro del producto.
-
-
-
-
-
-
-
-
-
-
-
-
-
+Aceptar historias grandes sin dividirlas y dejar para el final las pruebas en dispositivo real.
