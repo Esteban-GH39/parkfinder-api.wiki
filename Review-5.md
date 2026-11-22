@@ -5,8 +5,6 @@
 - Control de acceso por rol con token (JWT).
 - Billetera de saldo y reembolso al cancelar.
 - Notificaciones, alertas de disponibilidad y comisión de la plataforma.
-## Video de la Review
-Puedes ver la grabación completa aquí: [Sprint 5 Review - YouTube](PENDIENTE-ENLACE)
  
 ## Conclusiones
 - Se completaron 13 de los 31 puntos comprometidos: HU-28, HU-29 y HU-30.
