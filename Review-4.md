@@ -5,8 +5,6 @@
 - Herramientas de gestión para el dueño del parqueadero: reservas en tiempo real, estados, historial e ingresos.
 - Historial y calificaciones para el cliente.
 - Ingreso, cobro y salida de vehículos con placa.
-## Video de la Review
-Puedes ver la grabación completa aquí: [Sprint 4 Review - YouTube](PENDIENTE-ENLACE)
  
 ## Conclusiones
 - Se completaron 27 de los 30 puntos comprometidos.
